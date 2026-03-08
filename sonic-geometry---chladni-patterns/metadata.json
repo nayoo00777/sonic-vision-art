@@ -1,0 +1,5 @@
+{
+  "name": "Sonic Geometry - Chladni Patterns",
+  "description": "Visualize sound frequencies through dynamic geometric patterns and Chladni-inspired shapes.",
+  "requestFramePermissions": ["microphone"]
+}
